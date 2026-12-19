@@ -1,6 +1,6 @@
 # Pilotage — stratégie, chantiers, jalons, décisions attendues
 
-*Dernière mise à jour : 19/12/2026, 16 h 40 (disque externe remplacé : la configuration de production vise `Dock_1TB`, sidecar démarré à part, production à relancer par le propriétaire ; avant cela, 20/11 : étape 2 du lanceur livrée, relances 17 et 18, notifications, Q64, transcription lente signalée). Le tableau des chantiers ci-dessous date du 20/10 et reste à reprendre avec le point du 10/11.*
+*Dernière mise à jour : 19/12/2026, 16 h 31 (disque externe remplacé : la configuration de production vise `Dock_1TB`, sidecar démarré à part, production à relancer par le propriétaire ; avant cela, 20/11 : étape 2 du lanceur livrée, relances 17 et 18, notifications, Q64, transcription lente signalée). Le tableau des chantiers ci-dessous date du 20/10 et reste à reprendre avec le point du 10/11.*
 
 *Le document du chef d'orchestre. Tenu par la session Clairance, mis à jour à chaque livraison
 d'une session, à chaque décision du propriétaire et à chaque jalon franchi. Ouvert le 12/10/2026
