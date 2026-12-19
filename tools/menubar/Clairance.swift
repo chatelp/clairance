@@ -114,7 +114,7 @@ struct Instance: Identifiable, Sendable {
     let dependence: Dependence?
     let until: Date?            // when a test instance the launcher started must stop
     let adsbSource: String?     // what it reads its ADS-B from, when the launcher can read it too
-    let archiveVolume: String?  // the volume of the audio archive, "Crucial X8"
+    let archiveVolume: String?  // the volume of the audio archive, "Dock_1TB"
     let coatcLog: String        // co-atc's own log, before the day's suffix
     // Read from the server and the sidecar after the scan.
     var answers = false         // its /api/v1/health answered
